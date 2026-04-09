@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Enable dark mode via class -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+    }
+  </script>
+
+  <!-- Optional: persist theme -->
+  <script>
+    if (localStorage.theme === 'dark') {
+      document.documentElement.classList.add('dark');
+    } else if (localStorage.theme === 'light') {
+      document.documentElement.classList.remove('dark');
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300">
+
+  <!-- Navbar -->
+  <header class="p-4 flex flex-col sm:flex-row justify-between items-center border-b border-gray-200 dark:border-gray-700 gap-4">
+    <h1 class="text-xl font-bold">Seaumul Portfolio</h1>
+
+    <div class="flex flex-wrap items-center justify-center gap-4">
+      <a href="#about" class="hover:underline">About</a>
+      <a href="#projects" class="hover:underline">Projects</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+
+      <!-- Dark mode toggle -->
+      <button id="theme-toggle-btn" onclick="toggleTheme()" class="px-3 py-1 border rounded">
+        Toggle
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-16">
+    <h2 class="text-4xl font-bold mb-4">Hi, I'm Seaumul Islam</h2>
+    <p class="text-lg text-gray-600 dark:text-gray-300">
+      Quick learner and inclusive developer.
+    </p>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-4xl mx-auto px-4">
+    <h2 id="about">About Me</h2>
+
+<p>I am a highly motivated Computer Science student focused on accessibility and inclusive technology. Passionate about building solutions for visually impaired users.</p>
+
+<hr />
+
+<h2 id="skills">Skills</h2>
+
+<ul>
+  <li>Python, C/C++, Kotlin, Java</li>
+  <li>React, Next.js, Tailwind CSS</li>
+  <li>TensorFlow, Keras, OpenCV</li>
+  <li>MySQL, MongoDB</li>
+  <li>Git, Docker, Android Studio</li>
+</ul>
+
+<hr />
+
+<h2 id="projects">Projects</h2>
+
+<div class="grid md:grid-cols-2 gap-6 mt-6">
+
+<div class="p-5 border rounded-xl dark:border-gray-700">
+<h3 class="text-xl font-semibold">Student Lifecycle Management System</h3>
+<p class="text-sm mt-2 text-gray-600 dark:text-gray-300">
+Accessible system to enhance student productivity and communication using AI.
+</p>
+<p class="mt-2 text-xs">Tech: MERN, Next.js, Flask, Tailwind</p>
+<a href="https://github.com/Mhod-Seaumul-Islam-Khandaker/An-accessible-student-lifecycle-management-system-featuring-motivation-and-productivity-.git" class="text-blue-500 text-sm">View Project →</a>
+</div>
+
+<div class="p-5 border rounded-xl dark:border-gray-700">
+<h3 class="text-xl font-semibold">StudyMate (Android)</h3>
+<p class="text-sm mt-2 text-gray-600 dark:text-gray-300">
+Accessible study companion with text-to-speech and productivity tools.
+</p>
+<p class="mt-2 text-xs">Tech: Kotlin, Android</p>
+<a href="https://github.com/Mhod-Seaumul-Islam-Khandaker/StudyMate.git" class="text-blue-500 text-sm">View Project →</a>
+</div>
+
+<div class="p-5 border rounded-xl dark:border-gray-700">
+<h3 class="text-xl font-semibold">AccomoMate</h3>
+<p class="text-sm mt-2 text-gray-600 dark:text-gray-300">
+Platform connecting property owners and renters with modern UI.
+</p>
+<p class="mt-2 text-xs">Tech: MERN Stack</p>
+<a href="https://github.com/afridipolock/accomomate" class="text-blue-500 text-sm">View Project →</a>
+</div>
+
+<div class="p-5 border rounded-xl dark:border-gray-700">
+<h3 class="text-xl font-semibold">Pac-Man 3D</h3>
+<p class="text-sm mt-2 text-gray-600 dark:text-gray-300">
+3D version of classic Pac-Man using OpenGL.
+</p>
+<p class="mt-2 text-xs">Tech: Python, OpenGL</p>
+<a href="https://github.com/Mhod-Seaumul-Islam-Khandaker/Pacman-3D-with-opengl.git" class="text-blue-500 text-sm">View Project →</a>
+</div>
+
+</div>
+
+<hr />
+<h2 id="research-interests"><strong>Research Interests</strong></h2>
+
+<ul>
+  <li>Accessibility (a11y) and Human-Computer Interaction (HCI)</li>
+  <li>Artificial Intelligence (AI) and Machine Learning (ML)</li>
+  <li>Natural Language Processing (NLP)</li>
+  <li>Computer Vision and Pattern Recognition (CVPR)</li>
+</ul>
+
+<hr />
+
+<h2 id="experience"><strong>Experience</strong></h2>
+
+<ul>
+  <li>Research Assistant – Accessibility-focused university project</li>
+  <li>Research Volunteer – Computer vision navigation system</li>
+  <li>Teaching Assistant – Undergraduate courses</li>
+</ul>
+
+<hr />
+
+<h2 id="contact">Contact</h2>
+
+<ul>
+  <li>Email: <a href="mailto:seaumulislam@gmail.com">seaumulislam@gmail.com</a></li>
+  <li>GitHub: <a href="https://github.com/Mhod-Seaumul-Islam-Khandaker">GitHub</a></li>
+  <li>LinkedIn: <a href="https://linkedin.com/in/mhod-seaumul-islam-khandaker">LinkedIn</a></li>
+</ul>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-8 text-sm text-gray-500 dark:text-gray-400">
+    <div class="flex flex-col items-center gap-3">
+      <div class="flex items-center justify-center gap-6">
+        <a href="https://github.com/Mhod-Seaumul-Islam-Khandaker" target="_blank" rel="noopener" class="text-blue-600 hover:underline">GitHub</a>
+        <a href="https://www.linkedin.com/in/mhod-seaumul-islam-khandaker-63252a388/" target="_blank" rel="noopener" class="text-blue-600 hover:underline">LinkedIn</a>
+      </div>
+      <div>© 2026 Seaumul Portfolio</div>
+    </div>
+  </footer>
+
+  <!-- Theme Toggle Script -->
+  <script>
+    const themeToggleButton = document.getElementById('theme-toggle-btn');
+
+    function setToggleText() {
+      if (document.documentElement.classList.contains('dark')) {
+        themeToggleButton.textContent = 'Light';
+      } else {
+        themeToggleButton.textContent = 'Dark';
+      }
+    }
+
+    if (localStorage.theme === 'dark') {
+      document.documentElement.classList.add('dark');
+    } else if (localStorage.theme === 'light') {
+      document.documentElement.classList.remove('dark');
+    }
+
+    setToggleText();
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      if (html.classList.contains('dark')) {
+        html.classList.remove('dark');
+        localStorage.theme = 'light';
+      } else {
+        html.classList.add('dark');
+        localStorage.theme = 'dark';
+      }
+      setToggleText();
+    }
+  </script>
+
+</body>
+</html>
